@@ -6,8 +6,9 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-GustaDantas--Dev-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=dc2626)](https://github.com/GustaDantas-Dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Adicionar%20Perfil-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1f2937)]([ADICIONAR_LINKEDIN])
-[![Email](https://img.shields.io/badge/Email-Contato%20Profissional-111111?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1f2937)](mailto:[ADICIONAR_EMAIL])
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo%20Dantas-111111?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1f2937)](https://www.linkedin.com/in/gustavo-dantas-7b8b6a203)
+[![Email](https://img.shields.io/badge/Email-gustavo.fmm98%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1f2937)](mailto:gustavo.fmm98@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-(92)%2099323--2190-111111?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=1f2937)](https://wa.me/5592993232190)
 
 </div>
 
@@ -136,5 +137,6 @@ I am seeking **Junior Software Developer** opportunities (national and internati
 ## Contato Profissional
 
 - **GitHub:** [github.com/GustaDantas-Dev](https://github.com/GustaDantas-Dev)
-- **LinkedIn:** `[ADICIONAR_LINKEDIN]` *(preencher com a URL do seu perfil)*
-- **E-mail:** `[ADICIONAR_EMAIL]` *(preencher com seu e-mail profissional)*
+- **LinkedIn:** [linkedin.com/in/gustavo-dantas-7b8b6a203](https://www.linkedin.com/in/gustavo-dantas-7b8b6a203)
+- **E-mail:** [gustavo.fmm98@gmail.com](mailto:gustavo.fmm98@gmail.com)
+- **Telefone / WhatsApp:** [(92) 99323-2190](https://wa.me/5592993232190)
